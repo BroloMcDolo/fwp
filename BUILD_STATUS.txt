@@ -1,0 +1,16 @@
+BUILD STATUS: RETARGETED TO GEODE 5.10.1 / GD 2.2081 - NOT YET COMPILED
+
+Target: Windows x64
+Game: Geometry Dash 2.2081
+Geode: 5.10.1
+
+Changes from the Geode 6 draft:
+- mod.json: geode 5.10.1, gd.win 2.2081
+- CMake / build script messages point at SDK v5.10.1
+- Added .github/workflows/build.yml to build the .geode on GitHub Actions
+- Hooked signatures checked against the 2.2081 bindings:
+  GJBaseGameLayer::processCommands(float,bool,bool), PlayLayer::destroyPlayer,
+  PlayLayer::levelComplete(), PlayLayer::onQuit(), PauseLayer::customSetup()
+
+Still unverified: a real compile, GDR2 parsing, replay determinism, in-game behavior.
+This is a draft re-implementation, not the original Antic's Counter.
